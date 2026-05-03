@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TogetherWorks</title>
+<style>
+body{font-family:Arial;margin:0;background:#f4f6f9;scroll-behavior:smooth}
+header{background:#0a2540;color:white;padding:20px;text-align:center;position:sticky;top:0}
+header img{height:80px}
+nav{margin-top:10px}
+nav a{color:white;margin:0 10px;text-decoration:none;font-size:14px}
+section{padding:60px;max-width:1100px;margin:auto}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:white;padding:20px;border-radius:12px;box-shadow:0 4px 10px rgba(0,0,0,0.1)}
+.card img{width:100%;border-radius:10px}
+button{background:#0a2540;color:white;border:none;padding:10px;border-radius:6px;cursor:pointer}
+.hero{text-align:center;padding:80px;background:#e9eef3}
+footer{background:#0a2540;color:white;text-align:center;padding:20px}
+</style>
+</head>
+<body>
+
+<header>
+<img src="logo.png">
+<h1>TogetherWorks</h1>
+<p>Vive + Trabaja en un mismo lugar</p>
+<nav>
+<a href="#servicios">Servicios</a>
+<a href="#tecnologia">Tecnología</a>
+<a href="#comunidad">Comunidad</a>
+<a href="#reserva">Reserva</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Espacios híbridos para vivir y trabajar</h1>
+<p>La nueva forma de vivir en Barcelona</p>
+</section>
+
+<section id="servicios">
+<h2>Servicios</h2>
+<div class="grid">
+<div class="card">
+<img src="coliving.jpg">
+<h3>Co-Living</h3>
+<p>Vivienda moderna con servicios incluidos</p>
+<button onclick="reservar('Co-Living')">Reservar</button>
+</div>
+<div class="card">
+<img src="coworking.jpg">
+<h3>Co-Working</h3>
+<p>Espacios de trabajo flexibles</p>
+<button onclick="reservar('Co-Working')">Reservar</button>
+</div>
+</div>
+</section>
+
+<section id="tecnologia">
+<h2>Tecnología</h2>
+<div class="grid">
+<div class="card"><img src="vr.jpg"><p>Visitas VR</p></div>
+<div class="card"><img src="app.jpg"><p>Gestión digital</p></div>
+</div>
+</section>
+
+<section id="comunidad">
+<h2>Comunidad</h2>
+<div class="grid">
+<div class="card"><img src="networking.jpg"><p>Eventos</p></div>
+<div class="card"><img src="openday.jpg"><p>Open Days</p></div>
+</div>
+</section>
+
+<section>
+<h2>Ubicación</h2>
+<img src="mapa.jpg">
+</section>
+
+<section id="reserva">
+<h2>Reserva online</h2>
+<div class="card">
+<input type="text" id="nombre" placeholder="Nombre"><br><br>
+<select id="tipo"><option>Co-Living</option><option>Co-Working</option></select><br><br>
+<button onclick="enviar()">Confirmar</button>
+</div>
+</section>
+
+<footer>
+TogetherWorks © 2026
+</footer>
+
+<script>
+function reservar(t){alert('Seleccionado: '+t)}
+function enviar(){alert('Reserva enviada')}
+</script>
+
+</body>
+</html>
